@@ -1,0 +1,27 @@
+name: VAZ_DRIVE
+options:
+  bundleIdPrefix: com.nikitaalaca
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  VAZ_DRIVE:
+    type: application
+    platform: iOS
+    sources:
+      - path: VAZ_DRIVE
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.nikitaalaca.vazdrive
+        PRODUCT_NAME: VAZ_DRIVE
+        MARKETING_VERSION: "1.4"
+        CURRENT_PROJECT_VERSION: "5"
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1,2"
+        INFOPLIST_KEY_CFBundleDisplayName: VAZ DRIVE
+        INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription: "Подключение к BLE OBD-II адаптеру для чтения параметров автомобиля."
+        INFOPLIST_KEY_NSLocationWhenInUseUsageDescription: "Отображение текущего положения автомобиля на карте."
+        INFOPLIST_KEY_NSAppleMusicUsageDescription: "Управление воспроизведением музыки и отображение текущего трека."
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIUserInterfaceStyle: Dark
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO
